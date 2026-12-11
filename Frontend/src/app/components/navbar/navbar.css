@@ -1,0 +1,28 @@
+
+.navbar {
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-size: 16px;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffc107 !important;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
